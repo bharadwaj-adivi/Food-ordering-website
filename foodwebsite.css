@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.Ig {
+    height: 50px;
+    width: 120px;
+}
+
+.MilkShake {
+    color: lightgreen;
+}
+
+.Button {
+    background-color: transparent;
+    border-color: #058f9e;
+    border-width: 3px;
+    padding: 10px;
+    text-align: center;
+    color: #058f9e;
+
+}
+
+#navbar1 {
+    border-color: white;
+}
+
+#home {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#home1 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#home2 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#home3 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#home4 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+#home5 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.HeadingBox {
+    background-color: white;
+    width: 100%;
+
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.offer {
+    color: brown;
+}
+
+.head {
+    color: brown;
+    font-size: 50px;
+}
+
+.styhead {
+    font-family: "Courier New", monospace;
+    color: brown;
+
+}
+
+.para {
+    color: black;
+    font-size: 25px;
+}
+
+.Box {
+    background-color: white;
+    width: 100%;
+    transition-property: transform;
+    transition: transform 2s ease 0s, background-color 2s ease 0s;
+
+}
+
+.Box:hover {
+    transform: rotate(7deg);
+    background-color: #fabd05;
+}
+
+.HeadingBox {
+    transition: transform 2s ease-out 0s, background-color 1s ease 0s;
+}
+
+.HeadingBox:hover {
+    background-color: #80ffff;
+}
+
+.imgsty {
+    width: 100%;
+
+
+}
+
+.BGM {
+    background-image: linear-gradient(to bottom, #ffffff, #80ffff);
+    height: 100vh;
+    width: 100vw;
+}
+
+.BreakFasts {
+    background-image: linear-gradient(#ffffff, #80ffff);
+    height: auto;
+    background-size: cover;
+}
+
+.breakfastheading {
+    color: brown;
+    font-weight: bold;
+}
+
+.LunchItems {
+    height: auto;
+    background-image: linear-gradient(to bottom, #ffffff, #ffffff);
+}
+
+.lunchheading {
+    color: brown;
+    font-weight: bold;
+}
+
+.Box2 {
+    background-color: white;
+    width: 100%;
+    transition: transform 2s ease 0s, background-color 2s ease-out 0s;
+}
+
+.Box2:hover {
+    transform: rotate(-7deg);
+    background-color: #80ffff;
+}
+
+.headmeals {
+    color: black;
+    font-size: 24px;
+}
+
+.imgs {
+    margin: 20px;
+    padding: 30px;
+    height: 290px;
+    width: 170px;
+
+    text-align: left;
+}
+
+.imgs1 {
+    margin: 20px;
+    padding: 30px;
+    height: 290px;
+    width: 170px;
+
+    text-align: left;
+}
+
+.Box3 {
+    background-color: white;
+    width: 900px;
+
+    border-radius: 40px;
+    transition: transform 2s ease 0s, background-color 2s ease-out 0s;
+}
+
+.Box3:hover {
+
+    background-color: #80ffff;
+}
